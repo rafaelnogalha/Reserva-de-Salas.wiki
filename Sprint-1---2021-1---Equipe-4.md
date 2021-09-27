@@ -8,3 +8,5 @@
 
 ### Branch de desenvolvimento contida todas as funcionalidades implementadas
 * features/status
+
+### Papéis de cada membro durante a Sprint
