@@ -5,3 +5,6 @@
 * Marcus Vinicius Oliveira de Abrantes - 190034084
 * Rafael Henrique Nogalha de Lima  - 19/0036966
 * Tong Zhou - 190038764
+
+### Branch de desenvolvimento contida todas as funcionalidades implementadas
+* features/status
