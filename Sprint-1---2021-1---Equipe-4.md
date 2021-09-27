@@ -13,6 +13,15 @@
 #### Scrum Master
 * Leonardo Alves Riether
 #### Product Owner
+* Rafael Henrique Nogalha de Lima
 #### Demais Membros
-### Documentação do Código
-Ce consegue ver isso aqui?
+* Gustavo Tomás de Paula
+* Marcus Vinicius Oliveira de Abrantes
+* Tong Zhou
+### Funcionalidades Desenvolvidas
+#### Responsável(s) por cada funcionalidade
+
+### Regras De Negócio
+
+### Política de branching utilizada pelo grupo
+
