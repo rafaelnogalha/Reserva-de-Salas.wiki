@@ -38,4 +38,6 @@ Rafael Henrique Nogalha de Lima
 * Cada integrante do grupo trabalhou em um cenário e/ou no contexto e funcionalidade.
 
 ### Política de branching utilizada pelo grupo
-* Antes de começar as modificações era dado um git pull.
+* Antes de começar as modificações era dado um _git pull_
+* Antes de efetuar qualquer commit era dado um _git pull e/ou git stash_
+* Se fosse verificado qualquer conflito de _merge_ era necessário comunicar-se com o grupo
