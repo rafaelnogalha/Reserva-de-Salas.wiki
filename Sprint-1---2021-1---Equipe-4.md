@@ -10,3 +10,9 @@
 * features/status
 
 ### Papéis de cada membro durante a Sprint
+#### Scrum Master
+* Leonardo Alves Riether
+#### Product Owner
+#### Team
+### Documentação do Código
+
