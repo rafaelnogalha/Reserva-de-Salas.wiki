@@ -13,6 +13,6 @@
 #### Scrum Master
 * Leonardo Alves Riether
 #### Product Owner
-#### Team
+#### Demais Membros
 ### Documentação do Código
 
