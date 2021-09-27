@@ -18,10 +18,24 @@
 * Gustavo Tomás de Paula
 * Marcus Vinicius Oliveira de Abrantes
 * Tong Zhou
+
 ### Funcionalidades Desenvolvidas
+Arquivo _features/appointments/status_reserva.feature_ contendo as histórias de usuários para o desenvolvimento da funcionalidade
+
 #### Responsável(s) por cada funcionalidade
+* Cenario Triste aprovado apos vencimento
+Marcus Vinicius Oliveira de Abrantes
+* Cenario Triste aprovacao no mesmo horario
+Leonardo Alves Riether
+* Cenario Feliz aluguel aprovado
+Gustavo Tomás de Paula
+* Cenario Feliz aluguel reprovado
+Tong Zhou
+* Funcionalidade e Contexto
+Rafael Henrique Nogalha de Lima
 
 ### Regras De Negócio
+* Cada integrante do grupo trabalhou em um cenário e/ou no contexto e funcionalidade.
 
 ### Política de branching utilizada pelo grupo
-
+* Antes de começar as modificações era dado um git pull.
