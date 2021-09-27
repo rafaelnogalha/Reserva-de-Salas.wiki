@@ -41,3 +41,10 @@ Rafael Henrique Nogalha de Lima
 * Antes de começar as modificações era dado um _git pull_
 * Antes de efetuar qualquer commit era dado um _git pull e/ou git stash_
 * Se fosse verificado qualquer conflito de _merge_ era necessário comunicar-se com o grupo
+
+### Pontuação de Histórias do Usuário(_velocity_)
+* CENÁRIO 1 - 1P
+* CENÁRIO 2 - 1P
+* CENÁRIO 3 - 1P
+* CENÁRIO 4 - 1P
+
