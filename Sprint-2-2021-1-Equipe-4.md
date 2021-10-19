@@ -11,31 +11,33 @@
 
 ### Papéis de cada membro durante a Sprint
 #### Scrum Master
-* Leonardo Alves Riether
-#### Product Owner
-* Rafael Henrique Nogalha de Lima
-#### Demais Membros
 * Gustavo Tomás de Paula
-* Marcus Vinicius Oliveira de Abrantes
+#### Product Owner
 * Tong Zhou
+#### Demais Membros
+* Leonardo Alves Riether
+* Marcus Vinicius Oliveira de Abrantes
+* Rafael Henrique Nogalha de Lima
 
 ### Funcionalidades Desenvolvidas
-Arquivo _features/appointments/status_reserva.feature_ contendo as histórias de usuários para o desenvolvimento da funcionalidade
+Arquivo _spec/views/appointments/all_appointments_spec.rb_ e _spec/controllers/all_appointments_spec.rb_ contendo os testes de integração feitos em rspec.
 
 #### Responsável(s) por cada funcionalidade
-* Cenario Triste aprovado apos vencimento
-Marcus Vinicius Oliveira de Abrantes
-* Cenario Triste aprovacao no mesmo horario
-Leonardo Alves Riether
-* Cenario Feliz aluguel aprovado
+* Quando "Estado muda para aprovado"
 Gustavo Tomás de Paula
-* Cenario Feliz aluguel reprovado
-Tong Zhou
-* Funcionalidade e Contexto
+* Quando "Estado muda para reprovado"
 Rafael Henrique Nogalha de Lima
+* Quando "Estado solicitado"
+Tong Zhou
+* Quando "Estado aprovado persiste ao recarregar a página"
+Leonardo Alves Riether
+* Quando "Quando o status for reprovado"
+Marcus Vinicius Oliveira de Abrantes
+* Funcionalidade e Contexto
+
 
 ### Regras De Negócio
-* Cada integrante do grupo trabalhou em um cenário e/ou no contexto e funcionalidade.
+* Cada integrante do grupo trabalhou em um teste.
 
 ### Política de branching utilizada pelo grupo
 * Antes de começar as modificações era dado um _git pull_
@@ -43,8 +45,9 @@ Rafael Henrique Nogalha de Lima
 * Se fosse verificado qualquer conflito de _merge_ era necessário comunicar-se com o grupo
 
 ### Pontuação de Histórias do Usuário(_velocity_)
-* CENÁRIO 1 - 1P
-* CENÁRIO 2 - 1P
-* CENÁRIO 3 - 1P
-* CENÁRIO 4 - 1P
+* TESTE 1 - 1P
+* TESTE 2 - 1P
+* TESTE 3 - 1P
+* TESTE 4 - 1P
+* TESTE 5 - 1P
 
