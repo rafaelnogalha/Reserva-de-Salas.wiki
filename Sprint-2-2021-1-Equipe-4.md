@@ -39,9 +39,9 @@ Marcus Vinicius Oliveira de Abrantes
 * Cada integrante do grupo trabalhou em um teste.
 
 ### Política de branching utilizada pelo grupo
-* Antes de começar as modificações era dado um _git pull_
-* Antes de efetuar qualquer commit era dado um _git pull e/ou git stash_
-* Se fosse verificado qualquer conflito de _merge_ era necessário comunicar-se com o grupo
+* Antes de começar as modificações era dado um `git pull`
+* Antes de efetuar qualquer commit era dado um `git pull` e/ou `git stash`
+* Se fosse verificado qualquer conflito de merge era necessário comunicar-se com o grupo
 
 ### Pontuação de Histórias do Usuário(_velocity_)
 * TESTE 1 - 1P
