@@ -20,7 +20,7 @@
 * Rafael Henrique Nogalha de Lima
 
 ### Funcionalidades Desenvolvidas
-Arquivo _spec/views/appointments/all_appointments_spec.rb_ e _spec/controllers/all_appointments_spec.rb_ contendo os testes de integração feitos em rspec.
+Arquivo `spec/views/appointments/all_appointments_spec.rb` e `spec/controllers/all_appointments_spec.rb` contendo os testes de integração feitos em rspec.
 
 #### Responsável(s) por cada funcionalidade
 * Quando "Estado muda para aprovado"
@@ -33,7 +33,6 @@ Tong Zhou
 Leonardo Alves Riether
 * Quando "Quando o status for reprovado"
 Marcus Vinicius Oliveira de Abrantes
-* Funcionalidade e Contexto
 
 
 ### Regras De Negócio
