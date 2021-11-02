@@ -24,14 +24,10 @@ Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/
 
 #### Código final adaptado aos seguintes pontos:
 ##### Complexidade ciclomática < 10 por método
-- https://github.com/metricfu/Saikuro
 ##### ABC Score < 20 por método
-- https://github.com/whitesmith/rubycritic
 ##### Cobertura dos testes (RSpec) > 90%
-- https://github.com/colszowka/simplecov
 ##### Happy Path e Sad Path nas features do Cucumber
 ##### Documetação do código com RDoc
-- https://github.com/ruby/rdoc
 
 #### Responsável(s) por cada funcionalidade
 * Quando "Estado muda para aprovado"
