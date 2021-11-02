@@ -41,6 +41,15 @@ Leonardo Alves Riether
 * .strftime das colunas com data e appointment.id para os ids das salas
 Rafael Henrique Nogalha de Lima
 
+#### Resultados dos testes
+##### ABC Score(RubyCritic)
+Rodando o comando `$ rubycritic app/controllers/appointments_controller.rb` no diretório raiz do projeto podemos obter os seguintes resultados:
+* Score 73.29
+* Complexity 106.83
+* Churn 22
+* Smells 14
+
+Entretanto, observando apenas o método `status`, observamos que esse método não possui smells e é de baixa complexidade, dado que o resultado de uma solicitação apenas é salvo e redirecionado para a view `status.js.erb`.
 
 ### Regras De Negócio
 * Cada integrante do grupo trabalhou em um teste.
