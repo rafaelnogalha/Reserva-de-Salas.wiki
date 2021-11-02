@@ -20,7 +20,7 @@
 * Gustavo Tomás de Paula
 
 ### Funcionalidades Desenvolvidas
-Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/controllers/appointments_controller.rb` contendo a implementação para a issue (Tela de aprovação de agendamentos com formulários dinâmicos #131). Além disso, arquivos `spec/views/appointments/all_appointments_spec.rb` e `features/step_definitions/appointments/status_reserva_steps.rb` foram refatorados.
+Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/controllers/appointments_controller.rb` contendo a implementação para a issue (Tela de aprovação de agendamentos com formulários dinâmicos [#131](https://github.com/EngSwCIC/Reserva-de-Salas/issues/131)). Além disso, arquivos `spec/views/appointments/all_appointments_spec.rb` e `features/step_definitions/appointments/status_reserva_steps.rb` foram refatorados.
 
 #### Código final adaptado aos seguintes pontos:
 * Complexidade ciclomática < 10 por método:
