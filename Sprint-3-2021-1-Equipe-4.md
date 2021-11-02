@@ -24,15 +24,10 @@ Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/
 
 #### Código final adaptado aos seguintes pontos:
 * Complexidade ciclomática < 10 por método:
-** Resultado
 * ABC Score < 20 por método:
-** Resultado:
 * Cobertura dos testes (RSpec) > 90%:
-** Resultado:
 * Happy Path e Sad Path nas features do Cucumber:
-** Resultado:
 * Documetação do código com RDoc:
-** Resultado:
 
 #### Responsável(s) por cada funcionalidade
 * Refatoração do Quando "Estado muda para reprovado" 
