@@ -23,14 +23,14 @@
 Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/controllers/appointments_controller.rb` contendo a implementação para a issue (Tela de aprovação de agendamentos com formulários dinâmicos #131). Além disso, arquivos `spec/views/appointments/all_appointments_spec.rb` e `features/step_definitions/appointments/status_reserva_steps.rb` foram refatorados.
 
 #### Código final adaptado aos seguintes pontos:
-Complexidade ciclomática < 10 por método
+##### Complexidade ciclomática < 10 por método
 - https://github.com/metricfu/Saikuro
-ABC Score < 20 por método
+##### ABC Score < 20 por método
 - https://github.com/whitesmith/rubycritic
-Cobertura dos testes (RSpec) > 90%
+##### Cobertura dos testes (RSpec) > 90%
 - https://github.com/colszowka/simplecov
-Happy Path e Sad Path nas features do Cucumber
-Documetação do código com RDoc
+##### Happy Path e Sad Path nas features do Cucumber
+##### Documetação do código com RDoc
 - https://github.com/ruby/rdoc
 
 #### Responsável(s) por cada funcionalidade
