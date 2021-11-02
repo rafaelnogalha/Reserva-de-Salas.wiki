@@ -23,23 +23,23 @@
 Arquivos `app/views/all_appointments.html.erb`, `app/views/status.js.erb`, `app/controllers/appointments_controller.rb` contendo a implementação para a issue (Tela de aprovação de agendamentos com formulários dinâmicos #131). Além disso, arquivos `spec/views/appointments/all_appointments_spec.rb` e `features/step_definitions/appointments/status_reserva_steps.rb` foram refatorados.
 
 #### Código final adaptado aos seguintes pontos:
-Complexidade ciclomática < 10 por método
-ABC Score < 20 por método
-Cobertura dos testes (RSpec) > 90%
-Happy Path e Sad Path nas features do Cucumber
-Documetação do código com RDoc
+* Complexidade ciclomática < 10 por método
+* ABC Score < 20 por método
+* Cobertura dos testes (RSpec) > 90%
+* Happy Path e Sad Path nas features do Cucumber
+* Documetação do código com RDoc
 
 #### Responsável(s) por cada funcionalidade
-* Quando "Estado muda para aprovado"
+* Refatoração do Quando "Estado muda para reprovado" 
 Gustavo Tomás de Paula
-* Quando "Estado muda para reprovado"
-Rafael Henrique Nogalha de Lima
-* Quando "Estado solicitado"
-Tong Zhou
-* Quando "Estado aprovado persiste ao recarregar a página"
-Leonardo Alves Riether
-* Quando "Quando o status for reprovado"
+* Refatoração do Quando "Estado muda para aprovado"
 Marcus Vinicius Oliveira de Abrantes
+* Refatoração do Quando "Estado solicitado"
+Tong Zhou
+* Refatoração do Entao("a label deve mudar para {string}")
+Leonardo Alves Riether
+* .strftime das colunas com data e appointment.id para os ids das salas
+Rafael Henrique Nogalha de Lima
 
 
 ### Regras De Negócio
