@@ -50,10 +50,4 @@ Rafael Henrique Nogalha de Lima
 * Antes de efetuar qualquer commit era dado um `git pull` e/ou `git stash`
 * Se fosse verificado qualquer conflito de merge era necessário comunicar-se com o grupo
 
-### Pontuação de Histórias do Usuário(_velocity_)
-* TESTE 1 - 1P
-* TESTE 2 - 1P
-* TESTE 3 - 1P
-* TESTE 4 - 1P
-* TESTE 5 - 1P
 
