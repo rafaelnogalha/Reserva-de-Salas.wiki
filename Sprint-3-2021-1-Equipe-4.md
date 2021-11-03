@@ -54,6 +54,20 @@ Rodando o comando `$ rubycritic app/controllers/appointments_controller.rb` no d
 
 Entretanto, observando apenas o método `status`, observamos que esse método não possui smells e é de baixa complexidade, dado que o resultado de uma solicitação apenas é salvo e redirecionado para a view `status.js.erb`.
 
+##### Cobertura dos testes (RSpec) 
+Dos arquivos que aparecem ao rodar o comando `$sudo docker exec -t <id> rspec -c -fd spec/views/appointments/all_appointments_spec.rb, as que que foram feitas ou modificadas pelo grupo são:
+
+app/controllers/appointments_controller.rb	
+Covered: 24.00 %	
+
+Neste arquivo colocamos uma função status e fizemos o ajax funcionar com format.js. 
+
+app/models/appointment.rb	
+Covered: 85.71 %
+Neste arquivo colocamos apenas o def self.status_names no arquivo
+
+As porcentagens não são ideais, no entanto a maior parte do código presente nos arquivos já estavam no projeto e não foi feita pelo grupo.
+
 ### Tabela comparativa
 A tabela abaixo mostra os arquivos e métodos criados nessa sprint
 | Antes                      | Refatorado    |
