@@ -42,6 +42,9 @@ Leonardo Alves Riether
 Rafael Henrique Nogalha de Lima
 
 #### Resultados dos testes
+##### Complexidade ciclomátia(Saikuro)
+![Complexidade ciclomática](https://imgur.com/a/MdMVFmM)
+
 ##### ABC Score(RubyCritic)
 Rodando o comando `$ rubycritic app/controllers/appointments_controller.rb` no diretório raiz do projeto podemos obter os seguintes resultados:
 * Score 73.29
