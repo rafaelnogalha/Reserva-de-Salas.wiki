@@ -51,6 +51,16 @@ Rodando o comando `$ rubycritic app/controllers/appointments_controller.rb` no d
 
 Entretanto, observando apenas o método `status`, observamos que esse método não possui smells e é de baixa complexidade, dado que o resultado de uma solicitação apenas é salvo e redirecionado para a view `status.js.erb`.
 
+### Tabela comparativa
+A tabela abaixo mostra os arquivos e métodos criados nessa sprint
+| Antes                      | Refatorado    |
+|----------------------------|---------------|
+| views/                     | arquivo `status.js.erb` |
+| controllers/appointments_controller.rb | método `status` |
+| views/all_appointments.html.erb  | `form_for`, nome da coluna e `strftime` |
+| config/routes.rb | rota `change_status` |
+| models/appointment.rb | método `self.status_names` |
+
 ### Regras De Negócio
 * Cada integrante do grupo trabalhou em um teste.
 
