@@ -42,7 +42,7 @@ Leonardo Alves Riether
 Rafael Henrique Nogalha de Lima
 
 #### Resultados dos testes
-##### Complexidade ciclomátia(Saikuro)
+##### Complexidade ciclomática(Saikuro)
 ![Complexidade ciclomática](https://i.imgur.com/oa4emG8.png)
 
 ##### ABC Score(RubyCritic)
