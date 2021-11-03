@@ -43,7 +43,7 @@ Rafael Henrique Nogalha de Lima
 
 #### Resultados dos testes
 ##### Complexidade ciclomátia(Saikuro)
-![Complexidade ciclomática](https://imgur.com/a/MdMVFmM)
+![Complexidade ciclomática](https://i.imgur.com/oa4emG8.png)
 
 ##### ABC Score(RubyCritic)
 Rodando o comando `$ rubycritic app/controllers/appointments_controller.rb` no diretório raiz do projeto podemos obter os seguintes resultados:
